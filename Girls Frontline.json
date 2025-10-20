@@ -226,6 +226,14 @@
       "groups": {
         "": "/proxy/api/mangadex/chapter/798e55cf-dd25-4f85-bcd5-706374880aa5"
       }
+    },
+    "28": {
+      "title": "Intersection",
+      "volume": "",
+      "last_updated": "1760937823",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/01fc8cb6-d648-4f55-a966-7c6c0b3186b5"
+      }
     }
   }
 }
