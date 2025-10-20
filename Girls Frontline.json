@@ -1,0 +1,231 @@
+{
+  "title": "Girls Frontline",
+  "description": "Based on the popular mobile strategy game from MICA Team.\n\nIn the year 2030, \"The Belian Island Incident\" happened where a highly radioactive alien substance was accidentally exposed to the atmosphere, causing half the world's population to be killed or mutated into zombie-like creatures called ELID (Euroky Low-Emission Infectious Disease) and the land becoming contaminated and uninhabitable.\n\nIn response to the world suffering a shortage of Manpower, highly advanced androids with superior strength and advanced AI capable of expressing emotions called A-Dolls (Autonomous Dolls) were created.\n\nWhen World War 3 broke out in 2045 to 2051 over uncontaminated land and resources, Private Military Companies used A-Dolls with the ability to fight called T-Dolls (Tactical Dolls) in the war, which made them rich, becoming the de facto police and military of many nations after the war ended.\n\nHowever, in 2061, T-Dolls of the world's largest PMC, Sangvis Ferri, suddenly rebelled, killed their human masters and attack nearby human settlements. In response, Grifon & Kryuger PMC and their T-Dolls were hired to stop and contain the Sangvis Ferri Forces.",
+  "artist": "Ling",
+  "author": "",
+  "cover": "https://mangadex.org/covers/f677ba49-3348-4922-a772-f402a8aa0fb7/9d42d07d-623c-4a2f-a69e-bf29d90a7621.jpg",
+  "chapters": {
+    "1": {
+      "title": "Pilot",
+      "volume": "",
+      "last_updated": "1760935336",
+      "groups": {
+        "4Chan": "/proxy/api/mangadex/chapter/e6f478c2-d7a9-45cd-8479-26a5cdc7d7a2"
+      }
+    },
+    "2": {
+      "title": "Snowfield",
+      "volume": "",
+      "last_updated": "1760935555",
+      "groups": {
+        "4Chan": "/proxy/api/mangadex/chapter/2d86cbd0-a9b4-4dca-a5b4-d80866e73ce8"
+      }
+    },
+    "3": {
+      "title": "Echo",
+      "volume": "",
+      "last_updated": "1760935980",
+      "groups": {
+        "4Chan": "https://mangadex.org/chapter/83333bfc-8606-44b2-b7dc-54a63d0c34df"
+      }
+    },
+    "4": {
+      "title": "Frontline Branch",
+      "volume": "",
+      "last_updated": "1760936013",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/b584a57c-7aa7-4b0d-8620-172e710312a5"
+      }
+    },
+    "5": {
+      "title": "Hound and Friends",
+      "volume": "",
+      "last_updated": "1760936059",
+      "groups": {
+        "": [
+          "https://mangadex.org/chapter/6947cf16-d1bb-4d8d-86bf-1f3d820bad50"
+        ]
+      }
+    },
+    "6": {
+      "title": "Haze",
+      "volume": "",
+      "last_updated": "1760936101",
+      "groups": {
+        "": [
+          "https://mangadex.org/chapter/2a91960b-f0bf-4d33-8792-d25c9e8df4e8"
+        ]
+      }
+    },
+    "7": {
+      "title": "Hunter and Prey",
+      "volume": "",
+      "last_updated": "1760936139",
+      "groups": {
+        "": [
+          "https://mangadex.org/chapter/37e38837-0ac1-4de0-a8af-2ee9e1ab9505"
+        ]
+      }
+    },
+    "8": {
+      "title": "Scars",
+      "volume": "",
+      "last_updated": "1760936164",
+      "groups": {
+        "": "https://mangadex.org/chapter/df7f39f3-613b-475b-b4c7-54b4b83b492b"
+      }
+    },
+    "9": {
+      "title": "Message",
+      "volume": "",
+      "last_updated": "1760936233",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/7eddc522-f925-42b6-b381-0d1d31013fc5"
+      }
+    },
+    "10": {
+      "title": "Point of View",
+      "volume": "",
+      "last_updated": "1760936432",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/93790868-3177-445d-b547-7acee25621a3"
+      }
+    },
+    "11": {
+      "title": "Haze",
+      "volume": "",
+      "last_updated": "1760936556",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/139dc575-e6a1-4d9a-9a0b-532b92df4d18"
+      }
+    },
+    "12": {
+      "title": "Mutation",
+      "volume": "",
+      "last_updated": "1760936641",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/1394ed89-51ce-46bc-a73b-8d529b01746b"
+      }
+    },
+    "13": {
+      "title": "Pursuit",
+      "volume": "",
+      "last_updated": "1760936663",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/3aff1d1c-6547-4eee-814b-9b07f28ab702"
+      }
+    },
+    "14": {
+      "title": "Cat and Mouse",
+      "volume": "",
+      "last_updated": "1760936707",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/8fa69242-62b3-4886-b427-ddab73809205"
+      }
+    },
+    "15": {
+      "title": "Riddle",
+      "volume": "",
+      "last_updated": "1760936736",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/b9defa27-4d71-46df-913c-6b21ed4a5fd5"
+      }
+    },
+    "16": {
+      "title": "Nightfall",
+      "volume": "",
+      "last_updated": "1760936755",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/54c69d47-07a2-41af-9838-c5b76cd6f507"
+      }
+    },
+    "17": {
+      "title": "Pawn",
+      "volume": "",
+      "last_updated": "1760936780",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/b820ab30-2d5b-4a59-abd7-97958b74132c"
+      }
+    },
+    "18": {
+      "title": "Match",
+      "volume": "",
+      "last_updated": "1760936799",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/c787112b-ce91-4a6e-a372-b954f6a75102"
+      }
+    },
+    "19": {
+      "title": "Vermin",
+      "volume": "",
+      "last_updated": "1760936839",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/79bd53a7-66f0-49b6-b5df-1413e4ce301f"
+      }
+    },
+    "20": {
+      "title": "Desert",
+      "volume": "",
+      "last_updated": "1760937102",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/7ae8c222-6b90-415f-93c9-a55f7bde32b4"
+      }
+    },
+    "21": {
+      "title": "Lucid Dream",
+      "volume": "",
+      "last_updated": "1760937560",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/ece0e87c-0204-4e72-8bc3-f40900b37077"
+      }
+    },
+    "22": {
+      "title": "Captain",
+      "volume": "",
+      "last_updated": "1760937594",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/87bc2df1-5d04-4196-8332-40e0ded91c95"
+      }
+    },
+    "23": {
+      "title": "Homunculus",
+      "volume": "",
+      "last_updated": "1760937625",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/c4d0e235-5083-4cee-9fd5-ad264eba9065"
+      }
+    },
+    "24": {
+      "title": "Comet",
+      "volume": "",
+      "last_updated": "1760937674",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/8987bc62-57d3-4ff1-aec5-2de9815002ab"
+      }
+    },
+    "25": {
+      "title": "Wish",
+      "volume": "",
+      "last_updated": "1760937712",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/4f2853c0-f465-4f52-b616-bbecdab0a91e"
+      }
+    },
+    "26": {
+      "title": "Comrades",
+      "volume": "",
+      "last_updated": "1760937742",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/11dcc31e-11d7-4fcc-a121-bb865a185be0"
+      }
+    },
+    "27": {
+      "title": "Raid",
+      "volume": "",
+      "last_updated": "1760937759",
+      "groups": {
+        "": "/proxy/api/mangadex/chapter/798e55cf-dd25-4f85-bcd5-706374880aa5"
+      }
+    }
+  }
+}
